@@ -1,100 +1,259 @@
-# Hi, I'm Chaitanya Tiwari 
+# Chaitanya Tiwari
 
-B.Tech in Cyber Security @ VIT Bhopal University
+Cybersecurity Engineer | SOC Analyst | Detection Engineering | Threat Hunting | Security Automation
 
-Passionate about Cybersecurity, SOC Operations, Threat Detection, SIEM, VAPT, and Security Engineering.
-
----
-
-## About Me
-
-- Cyber Security Student
-- Hands-on experience with Wazuh SIEM
-- Building Home Labs for Detection & Monitoring
-- Learning Active Directory Security
-- Practicing Penetration Testing using Kali Linux
-- Interested in Blue Teaming, SOC Analysis, and Threat Hunting
+B.Tech in Cyber Security, VIT Bhopal University
 
 ---
 
-## 🛠️ Technical Skills
+## Professional Summary
 
-### Cybersecurity
-- SIEM
-- Wazuh
-- Active Directory
-- Windows Security
-- Linux Security
-- Threat Detection
+Cybersecurity enthusiast with hands-on experience in Security Operations Center (SOC) workflows, SIEM platforms, threat detection, log analysis, network security monitoring, vulnerability assessment, and security automation.
+
+Experienced in building enterprise-style cybersecurity labs involving attack simulation, endpoint monitoring, security event correlation, and incident investigation using industry-standard security tools.
+
+Strong interest in Blue Team Operations, Detection Engineering, Threat Hunting, Security Analytics, Cloud Security, and Security Automation.
+
+---
+
+## Core Cybersecurity Skills
+
+### Security Operations & Blue Teaming
+- Security Operations Center (SOC)
+- Security Monitoring
+- Incident Detection
+- Incident Investigation
+- Alert Triage
+- Event Correlation
+- Threat Hunting
+- Threat Intelligence
+- Security Analytics
 - Log Analysis
-- Network Security
-- Vulnerability Assessment
+- Detection Engineering
+- Security Automation
 
-### Tools
+### SIEM & Monitoring
+- Splunk
 - Wazuh
-- Kali Linux
-- Metasploit
-- Nmap
-- Wireshark
-- Burp Suite
-- Git & GitHub
+- ELK Stack (Elasticsearch, Logstash, Kibana)
+- Sysmon
+- Windows Event Logs
+- Linux Log Monitoring
+- Log Ingestion Pipelines
+- Dashboard Development
+- Alert Rule Creation
 
-### Programming
-- C++
+### Network Security
+- TCP/IP
+- DNS
+- DHCP
+- HTTP/HTTPS
+- Network Traffic Analysis
+- Packet Inspection
+- Firewall Concepts
+- IDS/IPS
+- Suricata
+- Snort
+- Wireshark
+- Network Forensics
+
+### Vulnerability Assessment & Penetration Testing
+- Vulnerability Assessment
+- Web Application Security Testing
+- Burp Suite
+- OWASP Top 10
+- Nmap
+- Metasploit
+- Enumeration
+- Reconnaissance
+- Service Analysis
+- Attack Surface Assessment
+
+### Operating Systems
+- Kali Linux
+- Ubuntu Linux
+- Windows
+- Windows Server
+- Active Directory Fundamentals
+- Linux Administration
+
+### Cloud Security
+- AWS IAM
+- EC2
+- EBS
+- VPC Fundamentals
+- Security Groups
+- Cloud Security Fundamentals
+
+### Security Concepts
+- CIA Triad
+- Authentication
+- Authorization
+- Access Control
+- Risk Management
+- Security Policies
+- Defense in Depth
+- MITRE ATT&CK Framework
+- Cyber Kill Chain
+
+---
+
+## Programming & Automation
+
+### Languages
 - Python
+- C++
 - JavaScript
+- SQL
+
+### Automation & Development
+- Security Automation
+- Log Parsing
+- API Integration
+- Scripting
+- Data Processing
 
 ### Web Development
 - Next.js
 - React.js
 - Flask
+- Node.js
+- Express.js
 - Tailwind CSS
-- SQL
+- REST APIs
 
 ---
 
 ## Featured Projects
 
-### Wazuh SIEM Home Lab
-- Configured Wazuh Manager and Agents
-- Centralized security log collection
-- Generated and analyzed alerts
-- Performed endpoint monitoring
+### Splunk SIEM Threat Detection Lab
 
-### Active Directory Home Lab
-- Built a Windows Active Directory environment
-- Practiced privilege escalation scenarios
-- Simulated attacks and monitored detections
+Enterprise-style SOC lab built using Splunk for centralized log collection, monitoring, threat detection, dashboard creation, and incident investigation.
 
-### Full Stack Web Applications
-- Developed responsive web applications using Next.js and Flask
-- Integrated APIs and backend databases
-- Implemented modern UI with Tailwind CSS
+Key Highlights:
+- Log Ingestion Pipeline
+- Security Dashboards
+- Detection Rules
+- Brute Force Detection
+- Authentication Monitoring
+- Incident Investigation
+- Threat Analytics
+
+Repository:
+https://github.com/ChaitanyaTi/Splunk-SIEM-Threat-Detection-Lab
+
+---
+
+### Aegis SOC Platform
+
+Security Operations Center platform focused on security event monitoring, log analysis, alert management, and threat detection.
+
+Technologies:
+- Python
+- ELK Stack
+- Flask
+- Security Analytics
+
+Features:
+- Security Dashboard
+- Threat Detection
+- Alert Visualization
+- Log Correlation
+
+---
+
+### Web Vulnerability Scanner
+
+Automated security testing solution capable of identifying common web vulnerabilities and assisting in security assessments.
+
+Features:
+- URL Scanning
+- Security Checks
+- Vulnerability Detection
+- Reporting
+
+---
+
+### Packet Sniffer & Analyzer
+
+Network monitoring and packet analysis application developed using Python and Scapy.
+
+Features:
+- Live Packet Capture
+- Protocol Analysis
+- Traffic Monitoring
+- Network Visibility
+
+---
+
+### Automated Security Compliance Checker
+
+Security compliance assessment tool designed to evaluate systems against security best practices and benchmark requirements.
+
+---
+
+## Cybersecurity Labs
+
+### SOC Detection Lab
+- Splunk Deployment
+- Log Collection
+- Security Dashboards
+- Alert Monitoring
+- Threat Detection
+
+### Wazuh Security Lab
+- Wazuh Manager
+- Agent Deployment
+- Endpoint Monitoring
+- Security Event Analysis
+
+### Active Directory Lab
+- Windows Server Environment
+- User Management
+- Authentication Monitoring
+- Security Configuration
+
+### Kali Linux Security Lab
+- Vulnerability Assessment
+- Penetration Testing Practice
+- Reconnaissance
+- Network Analysis
+
+---
+
+## Currently Learning
+
+- Detection Engineering
+- Advanced Threat Hunting
+- Cloud Security
+- AWS Security Services
+- Security Automation
+- Incident Response
+- Digital Forensics
+- Malware Analysis Fundamentals
+
+---
+
+## Certifications
+
+- Google Cybersecurity Professional Certificate
+- Google IT Support Professional Certificate
+- TCS Identity and Access Management Virtual Experience Program
 
 ---
 
 ## Resume
 
-[Download My Resume](./Chaitanya_CV_Main.pdf)
+[Download Resume](./Chaitanya_CV_Main.pdf)
 
 ---
 
-## Current Focus
+## Connect
 
-- SOC Analyst Skills
-- Detection Engineering
-- Threat Hunting
-- VAPT
-- Security Automation
-- Cloud Security Fundamentals
+GitHub: https://github.com/ChaitanyaTi
+
+LinkedIn: https://www.linkedin.com/in/chaitanyatiwari23/
 
 ---
 
-## Connect With Me
-
-- GitHub: https://github.com/ChaitanyaTi
-- LinkedIn: https://www.linkedin.com/in/chaitanyatiwari23/
-
----
-
-Always learning, building, and improving cybersecurity skills through hands-on labs and projects.
+Focused on building practical cybersecurity projects, security labs, and detection engineering solutions that simulate real-world security operations.
