@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="dark_mode.svg" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+    <img src="light_mode.svg" width="100%">
+  </picture>
 </p>
 
 # Chaitanya Tiwari
@@ -17,6 +20,20 @@ Cybersecurity enthusiast with hands-on experience in Security Operations Center 
 Experienced in building enterprise-style cybersecurity labs involving attack simulation, endpoint monitoring, security event correlation, and incident investigation using industry-standard security tools.
 
 Strong interest in Blue Team Operations, Detection Engineering, Threat Hunting, Security Analytics, Cloud Security, and Security Automation.
+
+---
+
+## Security Stack
+
+SIEM: Splunk, Wazuh, ELK
+
+Detection: Sysmon, Windows Event Logs, Linux Logs
+
+Security Tools: Burp Suite, Nmap, Wireshark, Metasploit
+
+Cloud: AWS
+
+Programming: Python, C++, JavaScript
 
 ---
 
@@ -148,7 +165,7 @@ https://github.com/ChaitanyaTi/Splunk-SIEM-Threat-Detection-Lab
 
 ---
 
-### Aegis SOC Platform
+### [Aegis SOC Platform](https://github.com/ChaitanyaTi/Aegis-SOC-Platform)
 
 Security Operations Center platform focused on security event monitoring, log analysis, alert management, and threat detection.
 
@@ -166,7 +183,7 @@ Features:
 
 ---
 
-### Web Vulnerability Scanner
+### [Web Vulnerability Scanner](https://github.com/ChaitanyaTi/Web-Vulnerability-Scanner)
 
 Automated security testing solution capable of identifying common web vulnerabilities and assisting in security assessments.
 
@@ -178,7 +195,7 @@ Features:
 
 ---
 
-### Packet Sniffer & Analyzer
+### [Packet Sniffer & Analyzer](https://github.com/ChaitanyaTi/Packet-Sniffer-Analyzer)
 
 Network monitoring and packet analysis application developed using Python and Scapy.
 
@@ -190,8 +207,7 @@ Features:
 
 ---
 
-### Automated Security Compliance Checker
-
+### [Automated Security Compliance Checker](https://github.com/ChaitanyaTi/Automated-Security-Compliance-Checker)
 Security compliance assessment tool designed to evaluate systems against security best practices and benchmark requirements.
 
 ---

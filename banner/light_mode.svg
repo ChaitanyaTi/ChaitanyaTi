@@ -1,0 +1,196 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="500"
+     viewBox="0 0 1200 500">
+
+    <rect width="100%" height="100%" fill="#ffffff"/>
+
+    <rect x="20" y="20" width="1160" height="460"
+          rx="15"
+          fill="#f6f8fa"
+          stroke="#1a7f37"
+          stroke-width="2"/>
+
+    <!-- ASCII FACE -->
+    <text x="35"
+          y="50"
+          font-family="Consolas, monospace"
+          font-size="4.8"
+          fill="#24292f"
+          xml:space="preserve">
+     irzu,  ^cbB$Mx-_~~~"     lcwOLU~           'l-[}fn1?_~i]jt1_,     ',!+[/nvcvnr/1[-+!I:"^'.                         
+     ,fz/   ~O%$Mr___+~i"      ^tmmL~     .^!)nQh8BB8#W8&*bwmqqwLu}-?{|juvcvvn/}_iI:"^`'.                               
+     ,tc(  IXM$Wji~~~+~i"        iXQl  ,[cwa%$$$$B&%@@@B%BB$$$$$$@88WW&*bwQv)i"'                                        
+.    ;jUU]~cb%Wj!i~~iiii^         ." ,nd8$$$$$$$@B$$$%8B@@$$$$$$$$$$$$$$$$$%ov!                                         
+?"   :nC0JQa&ariii~~~~++"         "[Ja@$$$$$$$$$$$$$$$$$$@@@$$$$$$$$$$@$@B@$$$8m]                                       
+/(!' iXQLZM$&u+~_-_+~!I,.      !/LaB$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@%BB@%&$hrl                                `I_{t
+[nnt)u0mqMB@dn/?iiI^.         t*$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@%8%BBM$&u^                       .^I-)rXQwmO0
+]uUULmwh@$%hYt]:             !o$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@&@$$a!                .^I_)xXJQOmwZOQ0md
+.?JZpqOOX1i^               '!x%$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@@B@$J          .^l-(xXCOmZOQQ0Owpka*W8%
+ "{]+;`               .^:i-}r0%$$$$$$$$$$$$$$$@@@@@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@n   .^I_1fvULL00OOZwpbk*M&8%%%%%%%
+                .`,l_})/tt|1})L8$$$$$$$$$BMhdZOwbbaM&B$$$$$$$$$$$@%8#oabkM%$$$$$$$$$$$@n)tncUCCCLLL0wdho*#MWW&&%B@@$$$$$
+          .^:I~?1|/tt/)}]+I"`..!tC#$$$$%kJx/)))/uCmqbo&B$$$$$$$$$@WkmLXxtuJqB$$$$$$$$$$8pwZOZwpho*#W88%B@BBBBB@@@$$$$$$$
+     '"l~?{|tt/|)}-i!I,,^.       x*$$%dY/}?_~+-[tcQwdh*8B@@@@@@$@%amCvt1)|(jmW$$$$$$$$$@88%B@$$$$$@@@@@@$$$$$$$$$$$$$$$$
+,;~]1|ttt/|)}]~I,^.             u$$$8U|]-__+_-[1|xYZbaM&8BB@@@@B%MbQzx)}{}[1fxd$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+tfrjf/(1}~I,^`                 ^Q@$$pj{?_++_??[{)/v0doW8%%B@$$@%WabOUufj|?~i~_jM$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+1}?~I:^^:I"                    'J%$@du}-+~~_??][1(xLpaW88%%B@@@BMabOJvjf(]!,^,1k$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$
+"^'                             r&@8qf?-+~~~+-}1(xYmdoW8%%%%B@B@B#kZJujt([i,' i0@$@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@B%8&
+                                _W%kz-i~~i-/xvCwb*W&%B@@@B@@@$$$$$B8WodZQx?:`  !ZB@$hJC0mpko#W8B@$$$$$$$$$$$$@B%8WM*##MW
+                                `k8UI[Qmdh*8%%%@$@@BB@$$$$$$$$$$$$$$$$$$$BW*k0C{!O$@YtfffjrxnuvzYCQZpba*MMMW&8%%B@$$$$$$
+",:,^.                    `:!?)txo&] c$$%a%BB@@@@@@B%*h@$$$$$%&@$$$$$$$$$@%hW8$Mkd$a]_-][{)|/ttffjjjrxnnnxnucJL0Zqdho#W8
+  .`":;:`          '"l-1tuXJLQQ0L*m^va&@b&@$$$$$$$$$$$bw$@$$$Jh$$$$$$$@@%B8oL%wwpa%w!IIlI;;:;IIIli~+_?][}1((|/ttfjjrxnuv
+I:,"^`'''   .`;~]/xcJ0OZmwqpbhoM*hp}|fJ8Op#BBMW$$$$$$$WU@B$$$rh@$$$$$8XqaaO({*, ^fBmuczUUYzvxj/){[?_~!lI;;Il!ii~+~lIi+-[
+ffj|)1(rnxrxcYC0mqqpkaao*##MM#WL(/U!i?|#YUbhM%B$$$$BMamOBd8$$XOd*B$$$B8*OOO(rm" .(bzfuqpddddbkbbbddppwOQCUXcnxf/(}_l,^''
+,!]|rvJZwqqphaoM&&88888&&WWWMMWfZhk__-_uh|nCpo888Wa0XUYBZna%BWv00po8@$$$BbY(h/:``xuqWvhoooo*#**##*###MMMW&#W@$@B%8&M#adq
+OZwqqpddwmZwdkkaoo**#MWWW&88%B8JBZc_llIIUq/[/Y0wpqmCuY%b[nkpL8WX0MW8@@B&kJXquI"^"J}]@C%BBBBBBBB@@@$@@@@BB@BB$$$@@@@@B%%%
+dkhaoo*W&888%B%BBB%*dm0Omwmwwwqc*YJ~,lI;`_z0Qphhaaam0#q-ILhJ_X8*q%@$$$B8okQ1;^'`"mh[mL$$$$$$$$$$$$$$$$$$$@@@BBB%%8%%88&&
+%BBBBBW%$$@BBB@$8pcxcCLUJQZqppdqCJh];!:`'I)YpMB$$$$aLUujYa*C)|t/w$$$$$$&Zv!`   .,qB|XW@@$$$$$$$$$$$$$$$$@BB%%%%%%%8888&8
+$$$$$$@@$@8MM#hpCfzc{i~/Qbhahha*Oxm(!i!i]tJb#%@$$$@8wk%$8%8W%&bO8$$$$$@8dr]"'^^`,qv1o$$$$$$$$$$$$$$$$$$@BB%%8%%%%%%%%%%%
+$$$$$$$$$$$BkCvnff/!ic0ZqpwmZ0QLJrQz~~}txLd#%$$$$$B8M*%$$$$$%W&$$$$$$$$B*Jx{-+;^]*/z&&&8%B@$$$$$$$$$$@@BB%%%%88%%BBB@BBB
+$$$$$$$$$%bJt+,`l?}rUmkhhoaahbqZO[fh1?tcCmkW@$$$$$@@$$$$$$$$$$$@88@$$$$Bowvj)[l,xo-0aao*MW&8%B@$$$@@@B%%%%%BBB%B@@@$$$$$
+$$@B%&#oaqY(+!?/QhkwwqpqZmwqwZLYUuY%YfxYQOb#B$$$$$@@W%oobo*pha&88&B$$$$8kZYuf(]{Zk1OmUQ0mk*8BBBBBB%%BBBBB@@@$$$$$$$@@B88
+BB%%888%B@8CxfudkUt|nCmwbkZUXYCmqbb8&dwwkkhaMB$$$$@%*%#adooph*%B@$$$$$@oqmwOCCYJoWo*aXX0O00Zmwo8@@$$$$$$$@B%%8WM*ahkbpqq
+0Zwpbkho**mCUrQwYq#%$$$$af/J0wddwmOq$@8&B@%&8B$$$@h0wh%$$$$$$$WmO&$$$$@8&8%8&M#MBWWW8MakbM%&hZ0w*%8&M*akbqmZOQCUYcnf//1]
+]})|tffjjt/rrjnrrOaOcUQcrnYLmboM8BBO*$$$$$$$$$$@8&MM8@$$$$$$$@8oa8$$$$$$$$$@@B%%BBBB$8B$8M8$$$&&#okqqwwZCUcr([-+!;"``""`
+[-~ilI:,"":!}tfjXpbZb*Lc#&WMM##aOzc?_8$$$$$$$$$B##Wobh*8@$$$@8M8$$$$$$$$$$$$$$BBB%W*aOOmZmwb&$@%#a*W%B%&*hbwOLJXcnf|){{[
+$$BB8WMobqZwaW8%%88%%pXoMMMMMo0j/uX}.]W$$$$$$$$@WhpCnzq&@$$$Bkq8B@$$$$$$$$$$$$dXYUCOmmwbadaM8$$$$@%%B&akho#M&8%B@BBB%8&&
+$$$$$$$$$$$@B%888&&W&wo8WW&oZr]{nJL?  !Z@$$$$$$$$B#ba&$$$$$$$B%@@@$$$$$$$$$$BaYuuczzYYXYYvuLOmqbd0YLkqt1(trxnuzYJCLOmqpb
+aa#8BBB@@B8&&&WWW&&M*ha#M*X}[r0mLv(:   -CM@$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$@WZvjjnXUUXzzXcczzcccccuxuuYJ/[{{}[[[}{1)1111)|
+qhW%@B%8%%8&&888#hdk*ob*oc/ctrYqqYJ{  ,{nUmoB$$$$$$$$$$$$$$$$$$$$$$$$$@*Ot?/|x|^fmOCUYXUJCOwqwmZ0UXCUJpbkkbhabwOQQUcnrft
+dba**#W&W&8%%Whmk&%%B$$&Or/|fcUUvuxl ;x|cJC0qa%@$$$$$$$$$$$$$$$$$@B%8*mu(-icYJl  fm0LJUUJC0wdpppqZQQzup#*M&BBB%&#ohhoM&W
+h*&BB8*o##W%%aYUZZmZUznf}I`^"'.'^"l: +wjzCZmZOqb*8B$$$$$$$$$$$B&#*ahpOUx|[vh|`   'vqwqqwwwpbbddddbkbww0h*W88%%%%&*ahhoMM
+phhqUnr1[--|vfjj(]-?()}i.            "*pLOmwwmOL0p*%$$$$$$$$BMkdk##aqQJU0*Wr.     'Xoaaakkhhhkhhkkho*hQwo#W&%%%8&#oahoMW
+""^.        }uu/}}|ft(~^  ' ' .       w$WhbqqwwZQQmh&@$$$$$@&oko8@B8M#W@$wi        :0ppbahbbhao#W&%B%8*koW8B@BB&#*ooo#8%
+           !jxxrrnxr1{^1"II`!'l .     ($$BW*akkbwOOpM@$$$$$@@BB$$$$$$$$*|.           I[}{t)iI!_?[1(fxnzcXLwqdh*MW888%B$$
+l^        'i)/xnrttUU_+(^).,, .      `;d$$@%8&&M*hbhWB@$$$$$$$$$$$$$$kz;              'lI     ^^           .'^,;[o$$$$@8
+{}i'  ^ .;^-)ttrf1fCriX+l~         '_}]~*$$$$$@@@BBBB@BB@$$$$$$$$$$h/?j+              ^`...  "I;",^``'          IdB$@$Bo
+Xu:~[[jr-^]nxxx|[[zUi;?''.       .ixr)},;p$$$$$$$$$$$$@@@@@@@$$$$a|l}rrn{"           ^I" ^~` "il,"^^``'.'       ~*$$$$@M
+kcYdpOx[[)YXrxj/"l?;   ,,.     .'lrXzn/-`,Q@$$$$$$@@@@@BBBB@@@$#f"I1//jxcYn~'        ~^  !]!"          .!       IZkkqZLY
+umBWohr+cbwkp(ll.    ^,^.  .''.'''?fvzn|}l'}p$$$$$$$$@@B%%%B$$Y,'i{/xcYLZbhJ+:;`    .~,`;[_il".      `,:`       `u*xI""^
+?vw%%oZkpCu1I    .`'`,^   ''   .^^^+)ucf(}I^Irk$$$$$@B%WWW&B%L .l1nXCZpdOc)~-()?_l:`';"i1}~!l!i;`               `uo~    
+,^:rbqv1l'    .^,:^.^.         .,;",!-(rt([!"`"?0$$$@8M#MWhvi.l1rcXUQ0Uu({(fnr(}[[}+";i[1]~!!i?{[_I`            `rmi    
+.  ',`      .`"^`.             `;i!,`'^l}|){i`   Y$$$@8&bf, I[fvXXzcvrjfrxnxrf(}[]_ii~~_-_~~il!_[}1?l,`.        .|L!    
+            ..     .           ',Il" ''.."~?-i"  ./M$$of^ ,_}fxxxnnxrrxrxxxrrj()1}][[]][[]-_~ii~--?-~!;"^'       '!,    
+                   '            '",,.',^'  ',Il,.  ;0X" .I-[trftffjjffffjjrjj/|t(|))((|({?+~i?|{[}]??_iI:"`'`'          
+     .'^`'  '^'   .              .'`' `^^"`. '^"'     `I_??}/(||(/ftttfjjjf///fftt|(|)1{[--iI[|))(1{[?_l:"`^;;^'        
+.'   `,;". ,+!`   .               ...    '```'  .   ';~?]_~/)(//frjfffftft/((t/|/|()11{{1{-;i{)(())1]_lI:^;i_~l;^.      
+"""..,,:^ ,_?!`   `'              ...     ....     ';i[[?_1uttffjft/||||)1)(||1))111{}]?_+!l?}{{}[]_~!~;.,(/1-~!;^^`    
+:l~`'I;,.^-?_I'   `'              .......''```'. ',+]?[}+ifxt|()())11}[]--[{1{[[[[]]?-+++~:l+-[[]_~ii+i ')ur/{-iIlI^'   
+;~_:.Il"I]1[!`                  .'`^^`'`'...  ^;`;i-]1}?i+/{{[]]?---~!!!!i_??_+-?]]??-?-_iIll!i+-_+++-' 1Xuf//-!-_l"`^: 
+:~_I.l+[||?;.                  '",,,`.      ^-|{I+_-???_I-}_~li~++_~;:::;!+_~!i_-?][?]]]-))]_~!;I~+~+- :nvx/ft!1}III-,i 
+;~i:.-1/1!'      ..            '","^      `!1|}!i???-+iI'1|_"'I+--+:``"":;i~!l!~+-]}}[[_]xnt(((}?__++i -uj)/c{-t]l")j^"'
+"~;^;|(_`  '`'^ .^    ..'  .. .'""^.    .^l_[]i,~--_~!;^ j1` 'l+-_;   '^":l!ll!~~_?]}}[~}xxrffft/||(}+.]/|+xu()1}I;nj" .
+^~;`-{I.`l?-l,' ...^,,"'. ''. .^^'.   ..^"~?)|/li~~~l:^..1^ .;~_+I. ..`^^,Illl!i+---}1]~[t/|/frrjf/|)[,+}_!Xv/)}-I+zf^ .
+`!,"!`,[/|~^.  'Ili!"' ..'' .'^"`    '^,l+1fjf|I!!ll;^` ;~  ';i~;.  ''''^,;;;l!i_-?-]}?+?}}[[1txuuj/({~I[~+Uu|11-"rU(..'
+"l`.^-tt]"    "^~;`  .''''  ``^``   `:l+1/xx/(_IiII;"`' _?   `:l`  '`.'`^":,:li~__][}]_+}(){[?]{)fuuf1-,}(}X/(1)l1YY? .'
+,l",{r(;     .'',.  .```'..'`""``. .I_[/xxf|}?;;lII,'   (:   '":^` '```''^,,;li~-?[{}-~+}()}}}[~:l+}fr}l_nru(11+(YUn"",`
+i;:_(1`      ^`.` .^^''`''^^":,^^'^,+[txr/}?_?:,":;".  '] '`. `,l^ ..'` '":Ill~-?[{1}i!_(())1]?]_,'.`_/}Iucx|)?{UUU[ _I,
+)],-}` .`   ^^ '^`^`'.'``^^^:I:",:Ii[(ff/)[)t(,^'^,`.  l-'^'  ' .        .'^,;!~-][{[ll~frjrxt(1+  i}i,!:tYnj|]YYUv,!{~I
+)j[~; .^.    '^^"`. ..`^",":II;Il~_])|t//trzz(`^'^^..  }I    ..             `,;l~++_+~!+_+-]}}1([:..I}|_;?Uzv(YJUz];/}-[
+utti' ^.   `:,'.`    .``^,:III!~+?[{)|//jxvvn]`^";`.  ^{   .`  .           ',II!~_???-_i"":lI'.:II`   I/)1ZLjzOCU/,tf1fz
+uvn+ ^`  .II.  .'    .'`"::I!i~-[})||tffrxxrui..+~;.  ~?  `''             '"I!l~_?[[[]?; .`^'  :l" .I: lUU*zjm0UnI|ujnXc
+ccXr"^  `+;          '`":;Ii_+?{)/fxxnunuvzXv" ~?_ii. ?+ .i,'         .'`^:Iiii_??[}[]-l   '   `^'  .!;`LkmnJwYu)rXzvXcj
+zzYQn^'.+!          .'^:Il+?[{|/tfrxrjxrnuxj|^,-[?!, '}' .,:'         .`,I~_?]}))((()_Ii"'.^   . '   ,}_woCYbUvvzYXXXXrt
+fcYJZn,`_'          .":Ii_]1(|//ffjfffrxrftux"lii`   ;[ '";;'         `":l~-]}1(|///);^,``^"'.''..  `)JUhkJZ0XXYYXXXYnt?
+|jzJOdr`!.         .^,l+]{)/||fjxnrfruvvvXJQx^"^`    !? `","        .^;!!~_?[1(||//(?''~l      '.`  -UZ*8aZqYXYYXXXYcf).
+rxrzLmw;".         ^;i?}}}1tt/xxuvrxzXzzYCLL|``'.    lI :!!^       ^li~___-]{(/tt/|(~  :;.       .. ]Qb8$*kCXXYXzXXzx/;!
+rucvcJw~"'        `l?(({??](trnnccnvXUYYYCLU]''      :. :ii^    'l-]]]]]]]]]{(/fft|)i  ''        '"'^upBB*kYzXXzzzXuj~]v
+uczcvcL(       `.`i(rr/(||-~}juvXzcXYUJUYUJzi        I. ^~i'  .!)ff|}[{}}}[][{|fjf|};   '         ;]|v0W88kUczcczzvf?[cx
+cccvcvvU~      '`l/vuxjjxr["`{vzXXXUJJUUYUzf;        _' ^ii  .~|fjff/1{11{}[][)/ft(? ":          ^{ucU0hB@kXzXcczcx1]Xr]
+    </text>
+
+    <!-- RIGHT PANEL -->
+    <text x="620"
+          y="70"
+          font-family="Consolas, monospace"
+          font-size="24"
+          fill="#1a7f37">
+chaitanya@soc
+    </text>
+
+    <text x="620"
+          y="95"
+          font-family="Consolas, monospace"
+          font-size="18"
+          fill="#24292f">
+-------------------------------------
+    </text>
+
+    <text x="620" y="140" font-size="18"
+          font-family="Consolas"
+          fill="#24292f">
+Role .......... SOC Analyst
+    </text>
+
+    <text x="620" y="175" font-size="18"
+          font-family="Consolas"
+          fill="#24292f">
+Focus ......... Detection Engineering
+    </text>
+
+    <text x="620" y="210" font-size="18"
+          font-family="Consolas"
+          fill="#24292f">
+SIEM .......... Splunk, Wazuh, ELK
+    </text>
+
+    <text x="620" y="245" font-size="18"
+          font-family="Consolas"
+          fill="#24292f">
+Cloud ......... AWS
+    </text>
+
+    <text x="620" y="280" font-size="18"
+          font-family="Consolas"
+          fill="#24292f">
+Projects ...... 4+
+    </text>
+
+    <text x="620" y="315" font-size="18"
+          font-family="Consolas"
+          fill="#24292f">
+Monitoring .... Active
+    </text>
+
+    <text x="620" y="350" font-size="18"
+          font-family="Consolas"
+          fill="#1a7f37">
+[ONLINE] Splunk SIEM Lab
+    </text>
+
+    <text x="620" y="380" font-size="18"
+          font-family="Consolas"
+          fill="#1a7f37">
+[ONLINE] Aegis SOC Platform
+    </text>
+
+    <text x="620" y="410" font-size="18"
+          font-family="Consolas"
+          fill="#1a7f37">
+[ONLINE] Web Vulnerability Scanner
+    </text>
+
+    <!-- Terminal Prompt -->
+    <text x="620"
+          y="455"
+          font-family="Consolas"
+          font-size="18"
+          fill="#1a7f37">
+chaitanya@github:~$
+    </text>
+
+    <rect x="815"
+          y="438"
+          width="12"
+          height="18"
+          fill="#1a7f37">
+
+        <animate attributeName="opacity"
+                 values="1;0;1"
+                 dur="1s"
+                 repeatCount="indefinite"/>
+
+    </rect>
+
+</svg>
