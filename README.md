@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="dark_mode.svg" width="100%">
+</p>
+
 # Chaitanya Tiwari
 
 Cybersecurity Engineer | SOC Analyst | Detection Engineering | Threat Hunting | Security Automation
@@ -245,6 +249,14 @@ Security compliance assessment tool designed to evaluate systems against securit
 ## Resume
 
 [Download Resume](./Chaitanya_CV_Main.pdf)
+
+---
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ChaitanyaTi&show_icons=true&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ChaitanyaTi&layout=compact&hide_border=true)
 
 ---
 
